@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* KaTeX styles for math rendering */
+@import "katex/dist/katex.min.css";
+
+:root {
+  --bg: #f8fafc;
+  --ink: #0f172a;
+  --accent: #2563eb;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+}
+
+.markdown-body h1 { @apply text-3xl font-bold mb-6 text-slate-900; }
+.markdown-body h2 { @apply text-2xl font-semibold mt-8 mb-4 text-slate-800 border-b border-slate-200 pb-2; }
+.markdown-body h3 { @apply text-xl font-medium mt-6 mb-3 text-slate-700; }
+.markdown-body p { @apply mb-4 leading-relaxed text-slate-600; }
+.markdown-body ul { @apply list-disc pl-6 mb-4 space-y-2 text-slate-600; }
+.markdown-body code { @apply bg-slate-100 px-1.5 py-0.5 rounded text-sm font-mono text-blue-700; }
+.markdown-body pre { @apply bg-slate-900 text-slate-100 p-4 rounded-lg overflow-x-auto mb-6 font-mono text-sm; }
+.markdown-body blockquote { @apply border-l-4 border-blue-500 pl-4 italic my-4 text-slate-500; }

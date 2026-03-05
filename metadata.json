@@ -1,0 +1,5 @@
+{
+  "name": "HexCell Planner Pro",
+  "description": "A technical tool for hexagonal cell planning, cluster layout, and frequency reuse optimization in cellular networks.",
+  "requestFramePermissions": []
+}
